@@ -1,0 +1,21 @@
+== nslookup www.shushubuyue.net ==
+服务器:  UnKnown
+Address:  fe80::c62b:44ff:fe26:8101
+
+名称:    www.shushubuyue.net.w.cdngslb.com
+Address:  183.253.58.25
+Aliases:  www.shushubuyue.net
+
+== NS shushubuyue.net ==
+服务器:  UnKnown
+Address:  fe80::c62b:44ff:fe26:8101
+
+shushubuyue.net	nameserver = vip4.alidns.com
+shushubuyue.net	nameserver = vip3.alidns.com
+== TXT shushubuyue.net ==
+服务器:  UnKnown
+Address:  fe80::c62b:44ff:fe26:8101
+
+shushubuyue.net	text =
+
+	"google-site-verification=9yoYdpXfjbmTWkcmUYJSG_kcge6jgVJtScRqP08B7CE"

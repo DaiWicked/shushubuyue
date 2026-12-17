@@ -1,0 +1,79 @@
+### GET https://www.shushubuyue.net/
+HTTP/1.1 200 OK
+Server: Tengine
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Vary: Accept-Encoding
+Date: Wed, 16 Dec 2026 16:05:30 GMT
+Vary: Accept-Encoding
+x-oss-request-id: 6B22B6CAF64A0E3337730A3A
+x-oss-cdn-auth: success
+ETag: "109A4E81082354FAC277C2F3268DF84B"
+Last-Modified: Wed, 16 Dec 2026 03:36:57 GMT
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 9649637932977142483
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQpQEYgYCAv7bZ85MaIiBmNzNkOWNhNTIwOTM0NjFiYmY5NWZlYWViODU2ZWU3Mg--
+Content-MD5: EJpOgQgjVPrCd8LzJo34Sw==
+x-oss-server-time: 2
+Via: cache38.l2nu20-17[3,0], kunlun12.cn9845[68,0]
+Timing-Allow-Origin: *
+EagleId: b7fd3aa017974371308517989e
+
+
+### GET https://shushubuyue.net/
+HTTP/1.1 301 Moved Permanently
+Server: Tengine
+Content-Type: text/html
+Content-Length: 178
+Connection: keep-alive
+Strict-Transport-Security: max-age=86400
+Date: Wed, 16 Dec 2026 16:05:31 GMT
+Location: http://www.shushubuyue.net/
+Via: ens-cache17.l2ea134-3[64,0], kunlun3.cn9845[83,0]
+Timing-Allow-Origin: *
+EagleId: b7fd3a9717974371310863198e
+
+
+### GET http://www.shushubuyue.net/
+HTTP/1.1 301 Moved Permanently
+Server: Tengine
+Date: Wed, 16 Dec 2026 16:05:31 GMT
+Content-Type: text/html
+Content-Length: 262
+Connection: keep-alive
+Location: https://www.shushubuyue.net/
+Via: kunlun3.cn9845[,0]
+Timing-Allow-Origin: *
+EagleId: b7fd3a9717974371312953313e
+
+
+### GET https://api.shushubuyue.net:43121/
+HTTP/1.1 404 Not Found
+Server: Tengine
+Date: Wed, 16 Dec 2026 16:05:31 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 139
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: Content-Type, Content-Length, Authorization, Accept, X-Requested-With , yourHeaderFeild
+Access-Control-Allow-Methods: PUT, POST, GET, DELETE, OPTIONS
+Content-Security-Policy: default-src 'self'
+X-Content-Type-Options: nosniff
+
+
+### GET https://api.shushubuyue.net:43301/
+HTTP/1.1 200 OK
+Server: Tengine
+Date: Wed, 16 Dec 2026 16:05:31 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 88
+Connection: keep-alive
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Headers: X-Requested-With
+Access-Control-Allow-Methods: PUT, POST, GET, DELETE, OPTIONS
+ETag: W/"58-oS97IKbsVvk2D6xa4h0fd3YPnZo"
+

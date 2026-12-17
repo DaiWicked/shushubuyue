@@ -1,0 +1,10 @@
+/v1/notice/event
+https://change-age-ssby-zbxbjgnvmj.cn-qingdao.fcapp.run/change-age
+https://fc.unclenoway.net/account/analytics/event
+https://fc.unclenoway.net/account/labels
+https://notice.gengleyuan.com
+https://notice.shushubuyue.net
+https://pzs-note-center-evdndslrea.cn-qingdao.fcapp.run
+});const n={};return t&&(n.userId=t),sw({url:`${iw.FC_BASE_URL}/account/ad/publish/api/ads/${e}/click`,method:
+});const n={};return t&&(n.userId=t),sw({url:`${iw.FC_BASE_URL}/account/ad/publish/api/ads/${e}/view`,method:
+})}getAds(e={}){const{gender:t,page:n=1,limit:r=10}=e;return t?sw({url:`${iw.FC_BASE_URL}/account/ad/publish/api/ads`,method:
